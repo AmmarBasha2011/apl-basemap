@@ -1,0 +1,20 @@
+{
+  "name": "basemap",
+  "package": "basemap",
+  "version": "1.0.0",
+  "title": "مكتبة basemap للغة APL",
+  "description": "مكتبة mpl_toolkits للغة APL. كلمات عربية للغة APL تلف حزمة mpl_toolkits.",
+  "entry": "basemap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "basemap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "basemap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-basemap"
+}
